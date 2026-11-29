@@ -109,3 +109,8 @@ These screenshots show the current published dashboard and its main evidence vie
 
 Open the [live dashboard](https://perumal100.github.io/Heat-Signal/) to use the coordinated filters.
 
+---
+
+## Portfolio
+
+Explore related AI engineering, data, and analytics work in [Perumal Marimuthu's portfolio](https://perumal100.github.io/Portfolio/).
